@@ -28,22 +28,22 @@
     "@originjs/vite-plugin-content": "^1.0.5",
     "@tailwindcss/vite": "^4.1.17",
     "@vitejs/plugin-vue": "^6.0.2",
-    "daisyui": "^5.5.5",
+    "daisyui": "^5.5.11",
     "dayjs": "^1.11.19",
-    "esbuild": "^0.27.0",
+    "esbuild": "^0.27.1",
     "pug": "^3.0.3",
     "tailwindcss": "^4.1.17",
-    "vite": "^7.2.4",
-    "vite-plugin-pages": "^0.33.1",
+    "vite": "^7.2.7",
+    "vite-plugin-pages": "^0.33.2",
     "vite-plugin-pages-sitemap": "^1.7.1",
-    "vitepress": "1.6.4"
+    "vitepress": "2.0.0-alpha.15"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.1.13",
+    "@tailwindcss/vite": "^4.1.17",
     "markdown-it": "^14.1.0",
     "pinia": "^3.0.4",
     "vitepress-pages": "^2.0.1",
-    "vue": "^3.5.24"
+    "vue": "^3.5.25"
   },
   "unused": {
     "autoprefixer": "^10.4.22",
