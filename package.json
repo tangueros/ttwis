@@ -40,7 +40,7 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.18",
-    "markdown-it": "^14.1.0",
+    "markdown-it": "^14.1.1",
     "pinia": "^3.0.4",
     "vitepress-pages": "^2.0.1",
     "vue": "^3.5.25"
